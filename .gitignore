@@ -11,3 +11,8 @@ vendor/
 coverage/
 *.swp
 .DS_Store
+
+# Local integration runtime and browser test artifacts
+.demo-runtime/
+playwright-report/
+test-results/
