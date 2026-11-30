@@ -4,7 +4,7 @@ This integration is based on the team repository's `origin/main` at `e8770c0`. T
 
 ## Start
 
-Use Go 1.26 or newer, Node 22 or newer, npm and a running Docker Desktop. From the repository root in PowerShell 7:
+Use Go 1.26.11 or newer, Node 22 or newer, npm and a running Docker Desktop. From the repository root in PowerShell 7:
 
 ```powershell
 .\run-demo.ps1
