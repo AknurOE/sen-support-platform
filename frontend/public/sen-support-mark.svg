@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="mark-title mark-desc">
+  <title id="mark-title">SEN Support</title>
+  <desc id="mark-desc">Two caregivers gently cradle a child.</desc>
+  <style>
+    :root { --color-brand: #17695e; --color-accent: #c04c2d; --color-on-brand: #ffffff; }
+    @media (prefers-color-scheme: dark) { :root { --color-brand: #235f55; --color-accent: #ef8d6b; --color-on-brand: #ffffff; } }
+  </style>
+  <rect x="1" y="1" width="46" height="46" rx="16" fill="var(--color-brand)"/>
+  <path d="M8 33c0-9 3-15 10-19m12 0c7 4 10 10 10 19" fill="none" stroke="var(--color-on-brand)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="15" cy="12" r="5" fill="var(--color-on-brand)"/>
+  <circle cx="33" cy="12" r="5" fill="var(--color-on-brand)"/>
+  <path d="M8 32c4 8 9 12 16 12s12-4 16-12" fill="none" stroke="var(--color-on-brand)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="24" cy="26" r="5.5" fill="var(--color-accent)"/>
+</svg>
