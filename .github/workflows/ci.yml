@@ -13,6 +13,20 @@ jobs:
   go-test:
     name: Go tests and vulnerability scan
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgres://postgres:postgres@127.0.0.1:5432/postgres?sslmode=disable
     steps:
       - name: Check out repository
         uses: actions/checkout@v4.2.2
@@ -46,6 +60,12 @@ jobs:
       - name: Audit frontend dependencies
         working-directory: frontend
         run: npm audit --audit-level=high
+      - name: Typecheck and lint
+        working-directory: frontend
+        run: npm run typecheck && npm run lint
+      - name: Test and build
+        working-directory: frontend
+        run: npm run lint:contract && npm test && npm run build && npm run size:bundle
 
   secrets:
     name: Secret scan
